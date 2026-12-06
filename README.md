@@ -9,7 +9,7 @@ A static personal website (HTML, CSS and JavaScript)
 | `index.html` | All page text: biography, research, experience, education |
 | `assets/style.css` | Design (colours, fonts, layout) |
 | `assets/main.js` | Builds the conference list and the searchable course list |
-| `data/Courses_Details.xlsx`, `data/Conferences_Details.xlsx` | Your source spreadsheets |
+| `data/Courses_Details.xlsx`, `data/Conferences_Details.xlsx` | The source spreadsheets |
 | `data/data.js` | Generated from the spreadsheets; read by the page |
 | `scripts/build_data.py` | Regenerates `data/data.js` |
 | `.nojekyll` | Tells GitHub to serve the files as they are |
