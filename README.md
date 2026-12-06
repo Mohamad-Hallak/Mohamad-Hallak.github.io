@@ -1,15 +1,6 @@
 # Mohamad Hallak: academic website
 
-A static personal website (HTML, CSS and JavaScript only, no build step) for GitHub Pages.
-
-## Publish on GitHub Pages
-
-1. Create a new **public** repository named exactly `Mohamad-Hallak.github.io`.
-2. Upload every file in this folder to the repository root (on GitHub: *Add file → Upload files*,
-   drag the contents in, then *Commit changes*).
-3. Open *Settings → Pages*. Under *Build and deployment* choose *Deploy from a branch*,
-   branch `main`, folder `/ (root)`, then *Save*.
-4. After one or two minutes the site is live at `https://mohamad-hallak.github.io`.
+A static personal website (HTML, CSS and JavaScript only, no build step)
 
 ## Files
 
