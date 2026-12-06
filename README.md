@@ -1,6 +1,6 @@
 # Mohamad Hallak: academic website
 
-A static personal website (HTML, CSS and JavaScript only, no build step)
+A static personal website (HTML, CSS and JavaScript)
 
 ## Files
 
